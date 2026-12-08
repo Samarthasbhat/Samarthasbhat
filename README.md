@@ -1,4 +1,8 @@
 # Hi, I'm Samartha Bhat 👋
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=E10600&center=true&vCenter=true&width=600&lines=Keep+building.;Keep+learning.;Turn+data+into+race+strategy.;Small+commits,+big+progress." alt="Typing animation" />
+</p>
+
 
 **Configuration Engineer at Clinigence Health** 🏥 | Remote | Based in India 🇮🇳
 
@@ -17,6 +21,7 @@ I work in health-tech, configuring and supporting healthcare software, and I bui
 
 ---
 
+
 ## 🚀 Featured projects
 
 ### 🏎️ [F1 Fastest Lap](https://github.com/Samarthasbhat/F1_Fastest_Lap)
@@ -32,12 +37,14 @@ Analyzes tyre degradation and fuel usage for an individual driver using the Fast
 
 ## 🌱 Currently
 
-- 🔨 **Building:** Interactive Formula 1 race analysis dashboards with Streamlit and FastF1
+- 🔨 **Building:** A PhonePe payment flow, covering [the part you're working on, e.g. UPI transaction handling, payment status tracking, or a flow simulation]
+- 🏎️ **Also working on:** Interactive Formula 1 race analysis dashboards with Streamlit and FastF1
 - 📚 **Learning:** SQL, FastAPI, and machine learning basics to take my data projects beyond analysis
 - 🤝 **Open to:** collaborating on data and open-source projects, especially around FastF1
-
+  
 ---
 
 ## 📫 Let's connect
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/samarthabhat)
+
